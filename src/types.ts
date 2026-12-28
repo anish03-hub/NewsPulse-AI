@@ -1,0 +1,60 @@
+export type Article = {
+  id: string;
+  headline: string;
+  publisher: string;
+  url: string;
+  published_at: string;
+  collected_at: string;
+  summary: string;
+  image_url?: string;
+  score: number;
+  priority: string;
+  category: string;
+  saved: boolean;
+  duplicate_of: string | null;
+  breakdown: Record<string, number>;
+  similarity: number;
+  reference_topic: string;
+  rejection_reason: string | null;
+  why: string;
+  audience: string;
+  hook: string;
+  angle: string;
+  format: string;
+  recommendation_method: string;
+  data_origin: string;
+  raw_score: number;
+  financial_evidence: boolean;
+};
+export type Notice = {
+  id: string;
+  article_id: string;
+  headline: string;
+  created_at: string;
+  read: number;
+};
+export type Settings = { high: number; medium: number; low: number };
+export type Dashboard = {
+  articles: Article[];
+  stats: Record<string, number>;
+  notifications: Notice[];
+  settings: Settings;
+  last_updated: string | null;
+  topics: string[];
+  demo_manifest: { reference_time: string; captured_at: string } | null;
+  status: {
+    state: string;
+    error: string | null;
+    model: string;
+    refreshing: boolean;
+    offline?: boolean;
+    data_state?: string;
+    feeds: {
+      publisher: string;
+      url: string;
+      ok: boolean;
+      count: number;
+      error?: string;
+    }[];
+  };
+};

@@ -1,0 +1,37 @@
+[
+  {
+    "publisher": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
+    "checked_at": "2026-12-24T20:09:30.919568+00:00",
+    "ok": true,
+    "count": 35
+  },
+  {
+    "publisher": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "checked_at": "2026-12-24T20:09:30.920012+00:00",
+    "ok": true,
+    "count": 35
+  },
+  {
+    "publisher": "Indian Express",
+    "url": "https://indianexpress.com/section/business/feed/",
+    "checked_at": "2026-12-24T20:09:30.920118+00:00",
+    "ok": true,
+    "count": 35
+  },
+  {
+    "publisher": "Indian Express",
+    "url": "https://indianexpress.com/section/sports/feed/",
+    "checked_at": "2026-12-24T20:09:30.920199+00:00",
+    "ok": true,
+    "count": 35
+  },
+  {
+    "publisher": "Indian Express",
+    "url": "https://indianexpress.com/section/entertainment/bollywood/feed/",
+    "checked_at": "2026-12-24T20:09:30.920296+00:00",
+    "ok": true,
+    "count": 35
+  }
+]

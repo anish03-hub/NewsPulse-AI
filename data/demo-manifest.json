@@ -1,0 +1,9 @@
+{
+  "captured_at": "2026-12-24T20:09:30.920296+00:00",
+  "reference_time": "2026-12-24T20:09:30.920296+00:00",
+  "count": 20,
+  "provenance": "Publisher RSS metadata retrieved directly; titles, URLs and publication timestamps are unmodified.",
+  "purpose": "Personal non-commercial internship demonstration; follow original links for full reporting.",
+  "freshness": "Frozen capture clock used only for demo scoring; live mode uses current UTC.",
+  "incoming_story": "Separate genuine ICRA export-projection article. Simulates new arrival, not a new publication."
+}
